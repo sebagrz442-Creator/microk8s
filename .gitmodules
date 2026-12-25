@@ -1,0 +1,39 @@
+[submodule "Wiedza"]
+	path = Wiedza
+	url = https://github.com/sebagrz442-Creator/Wiedza.git
+[submodule "atlascode"]
+	path = atlascode
+	url = https://github.com/sebagrz442-Creator/atlascode.git
+[submodule "Shizuku-API"]
+	path = Shizuku-API
+	url = https://github.com/sebagrz442-Creator/Shizuku-API.git
+[submodule "websites-notes"]
+	path = websites-notes
+	url = https://github.com/sebagrz442-Creator/websites-notes.git
+[submodule "shevery"]
+	path = shevery
+	url = https://github.com/sebagrz442-Creator/shevery.git
+[submodule "Apka"]
+	path = Apka
+	url = https://github.com/sebagrz442-Creator/Apka.git
+[submodule "acode-plugin-docs"]
+	path = acode-plugin-docs
+	url = https://github.com/sebagrz442-Creator/acode-plugin-docs.git
+[submodule "Wielkiblad"]
+	path = Wielkiblad
+	url = https://github.com/sebagrz442-Creator/Wielkiblad.git
+[submodule "WAGA80"]
+	path = WAGA80
+	url = https://github.com/sebagrz442-Creator/WAGA80.git
+[submodule "Owca"]
+	path = Owca
+	url = https://github.com/sebagrz442-Creator/Owca.git
+[submodule "Gebets."]
+	path = Gebets.
+	url = https://github.com/sebagrz442-Creator/Gebets..git
+[submodule "Faza-1"]
+	path = Faza-1
+	url = https://github.com/sebagrz442-Creator/Faza-1.git
+[submodule "Nowy"]
+	path = Nowy
+	url = https://github.com/sebagrz442-Creator/Nowy.git
